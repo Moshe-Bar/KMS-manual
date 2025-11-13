@@ -1,0 +1,8 @@
+{
+  "printWidth": 200,
+  "jsxSingleQuote": false,
+  "jsxBracketSameLine": true,
+  "bracketSameLine": true,
+  "proseWrap": "never",
+  "arrowParens": "avoid"
+}
